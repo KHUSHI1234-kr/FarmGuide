@@ -1,0 +1,18 @@
+
+{
+	"name": "node_chatbot",
+	"version": "1.0.0",
+	"description": "Node chatbot service for FarmGuide",
+	"main": "index.js",
+	"type": "commonjs",
+	"scripts": {
+		"start": "node index.js"
+	},
+	"dependencies": {
+		"express": "^4.18.2",
+		"mysql2": "^3.2.0",
+		"dotenv": "^16.0.0",
+		"body-parser": "^1.20.2",
+		"cors": "^2.8.5"
+	}
+}
